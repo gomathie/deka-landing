@@ -8,7 +8,7 @@
           <span class="privacy-hero__badge">Legal</span>
           <h1 class="privacy-hero__title">Privacy Policy</h1>
           <p class="privacy-hero__lead">
-            Your trust matters. This policy explains how DEKA ERP collects, uses, and protects your information.
+            Your trust matters. This policy explains how DEKA Central collects, uses, and protects your information.
           </p>
           <p class="privacy-hero__date">Last updated: {{ lastUpdated }}</p>
         </header>
@@ -70,10 +70,10 @@ const sections = [
     num: '01',
     title: 'Information We Collect',
     content: `
-      <p>We collect information that you provide directly when using DEKA ERP services:</p>
+      <p>We collect information that you provide directly when using DEKA Central services:</p>
       <ul>
         <li><strong>Account Information:</strong> Name, email address, company name, phone number, and billing details when you create an account or subscribe to our services.</li>
-        <li><strong>Business Data:</strong> Records you create within DEKA ERP, including customer data, invoices, purchase orders, inventory records, and accounting entries. This data belongs to you and is processed solely to deliver the service.</li>
+        <li><strong>Business Data:</strong> Records you create within DEKA Central, including customer data, invoices, purchase orders, inventory records, and accounting entries. This data belongs to you and is processed solely to deliver the service.</li>
         <li><strong>Usage Data:</strong> Information about how you interact with our platform, including pages visited, features used, session duration, and performance metrics.</li>
         <li><strong>Device & Technical Data:</strong> Browser type, operating system, IP address, and device identifiers collected automatically through cookies and similar technologies.</li>
         <li><strong>Support Communications:</strong> Messages, files, and information shared when you contact our support team.</li>
@@ -87,7 +87,7 @@ const sections = [
     content: `
       <p>We use collected information for the following purposes:</p>
       <ul>
-        <li><strong>Service Delivery:</strong> To provide, maintain, and improve DEKA ERP, including processing your business data, generating reports, and enabling multi-company management.</li>
+        <li><strong>Service Delivery:</strong> To provide, maintain, and improve DEKA Central, including processing your business data, generating reports, and enabling multi-company management.</li>
         <li><strong>Account Management:</strong> To manage your subscription, authenticate access, and provide customer support.</li>
         <li><strong>Security:</strong> To detect and prevent fraud, unauthorized access, and other security threats. All sessions are tokenized with full audit logging.</li>
         <li><strong>Communication:</strong> To send service-related notifications, updates, and, with your consent, marketing communications.</li>
@@ -100,11 +100,11 @@ const sections = [
     num: '03',
     title: 'Data Storage & Security',
     content: `
-      <p>DEKA ERP employs industry-standard security measures to protect your data:</p>
+      <p>DEKA Central employs industry-standard security measures to protect your data:</p>
       <ul>
         <li><strong>Encryption:</strong> All data is encrypted in transit using TLS 1.3 and at rest using AES-256 encryption.</li>
         <li><strong>Cloud Infrastructure:</strong> Our cloud instances run on SOC 2 Type II compliant infrastructure with automated backups and disaster recovery.</li>
-        <li><strong>Self-Hosted Options:</strong> For organizations choosing on-premises deployment, data remains entirely within your infrastructure. DEKA ERP does not access self-hosted instances unless explicitly authorized for support purposes.</li>
+        <li><strong>Self-Hosted Options:</strong> For organizations choosing on-premises deployment, data remains entirely within your infrastructure. DEKA Central does not access self-hosted instances unless explicitly authorized for support purposes.</li>
         <li><strong>Access Controls:</strong> Role-based access controls (RBAC) ensure users can only access data appropriate to their permissions within your organization.</li>
         <li><strong>Data Isolation:</strong> In multi-company configurations, strict data separation ensures that each legal entity's records are independently isolated.</li>
       </ul>
@@ -129,7 +129,7 @@ const sections = [
     num: '05',
     title: 'Cookies & Tracking',
     content: `
-      <p>DEKA ERP uses cookies and similar technologies to:</p>
+      <p>DEKA Central uses cookies and similar technologies to:</p>
       <ul>
         <li><strong>Essential Cookies:</strong> Maintain your authenticated session and security tokens. These cannot be disabled.</li>
         <li><strong>Functional Cookies:</strong> Remember your preferences, including language selection (English, Arabic, French, Spanish, Portuguese) and interface settings.</li>
@@ -148,7 +148,7 @@ const sections = [
         <li><strong>Access:</strong> Request a copy of the personal data we hold about you.</li>
         <li><strong>Rectification:</strong> Request correction of inaccurate or incomplete data.</li>
         <li><strong>Deletion:</strong> Request deletion of your personal data, subject to legal retention requirements.</li>
-        <li><strong>Data Portability:</strong> Export your business data in standard formats (CSV, Excel, PDF) at any time from within the DEKA ERP application.</li>
+        <li><strong>Data Portability:</strong> Export your business data in standard formats (CSV, Excel, PDF) at any time from within the DEKA Central application.</li>
         <li><strong>Objection:</strong> Object to certain types of data processing, including direct marketing.</li>
         <li><strong>Withdraw Consent:</strong> Where processing is based on consent, you may withdraw it at any time.</li>
       </ul>
@@ -187,7 +187,7 @@ const sections = [
     num: '09',
     title: 'Children\'s Privacy',
     content: `
-      <p>DEKA ERP is a business software platform and is not intended for use by individuals under the age of 16. We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us and we will promptly delete it.</p>
+      <p>DEKA Central is a business software platform and is not intended for use by individuals under the age of 16. We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us and we will promptly delete it.</p>
     `
   },
   {
@@ -198,7 +198,7 @@ const sections = [
       <p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology, or legal requirements. When we make material changes:</p>
       <ul>
         <li>We will update the "Last updated" date at the top of this page.</li>
-        <li>For significant changes, we will provide prominent notice within the DEKA ERP application or via email.</li>
+        <li>For significant changes, we will provide prominent notice within the DEKA Central application or via email.</li>
         <li>Your continued use of the service after changes take effect constitutes acceptance of the updated policy.</li>
       </ul>
     `

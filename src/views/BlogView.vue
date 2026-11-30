@@ -92,7 +92,7 @@
         <aside class="blog-cta" v-reveal>
           <h2 class="blog-cta__title">Reading about it is the easy part</h2>
           <p class="blog-cta__text">
-            Every process described here is something DEKA ERP does out of the box.
+            Every process described here is something DEKA Central does out of the box.
             Start a workspace and try it against your own numbers.
           </p>
           <div class="blog-cta__actions btn-row">
@@ -144,11 +144,11 @@ const tagStyle = (id) => {
 }
 
 onMounted(() => {
-  document.title = 'Blog — DEKA ERP'
+  document.title = 'Blog — DEKA Central'
 })
 
 onUnmounted(() => {
-  document.title = 'DEKA ERP'
+  document.title = 'DEKA Central'
 })
 </script>
 

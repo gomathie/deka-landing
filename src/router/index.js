@@ -29,7 +29,7 @@ const routes = [
     path: '/blog',
     name: 'Blog',
     component: () => import('../views/BlogView.vue'),
-    meta: { title: 'Blog — DEKA ERP' },
+    meta: { title: 'Blog — DEKA Central' },
   },
   {
     path: '/blog/:slug',
@@ -40,19 +40,19 @@ const routes = [
     path: '/privacy',
     name: 'PrivacyPolicy',
     component: PrivacyPolicyView,
-    meta: { title: 'Privacy Policy — DEKA ERP' },
+    meta: { title: 'Privacy Policy — DEKA Central' },
   },
   {
     path: '/sitemap',
     name: 'SiteMap',
     component: () => import('../views/SiteMapView.vue'),
-    meta: { title: 'Site Map — DEKA ERP' },
+    meta: { title: 'Site Map — DEKA Central' },
   },
   {
     path: '/:pathMatch(.*)*',
     name: 'NotFound',
     component: NotFoundView,
-    meta: { title: 'Page Not Found — DEKA ERP' },
+    meta: { title: 'Page Not Found — DEKA Central' },
   },
 ]
 

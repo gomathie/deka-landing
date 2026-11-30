@@ -5,7 +5,7 @@
         <span class="section-label">Deployment</span>
         <h2 class="section-title">Your infrastructure, or ours</h2>
         <p class="section-subtitle">
-          Run DEKA ERP on our managed cloud, or deploy it entirely on your own
+          Run DEKA Central on our managed cloud, or deploy it entirely on your own
           servers — critical where data residency matters.
         </p>
       </div>
@@ -75,13 +75,15 @@
 
       <!-- Language support note -->
       <div class="deploy__languages">
-        <span class="deploy__languages-label">Available in 5 languages</span>
+        <span class="deploy__languages-label">Available in 7 languages</span>
         <div class="deploy__lang-tags">
           <span class="deploy__lang-tag">English</span>
           <span class="deploy__lang-tag">العربية</span>
           <span class="deploy__lang-tag">Français</span>
           <span class="deploy__lang-tag">Español</span>
           <span class="deploy__lang-tag">Português (BR)</span>
+          <span class="deploy__lang-tag">Русский</span>
+          <span class="deploy__lang-tag">Kiswahili</span>
         </div>
       </div>
     </div>

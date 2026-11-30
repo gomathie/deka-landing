@@ -420,31 +420,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dekaerp.com/guide/website-blog-posts</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dekaerp.com/guide/website-pages</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dekaerp.com/guide/website-customers</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dekaerp.com/guide/website-configurations</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dekaerp.com/guide/website-settings</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dekaerp.com/guide/employees-employees</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

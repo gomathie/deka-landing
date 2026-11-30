@@ -2,7 +2,7 @@
   <footer class="footer" id="site-footer">
     <div class="container footer__inner">
       <div class="footer__brand">
-        <router-link to="/" aria-label="DEKA ERP Home">
+        <router-link to="/" aria-label="DEKA Central Home">
           <img src="/logos/logo.svg" alt="DEKA" class="footer__logo" width="32" height="32" />
         </router-link>
         <p class="footer__tagline">The all-in-one ERP for growing businesses.</p>
@@ -39,7 +39,7 @@
       </div>
 
       <div class="footer__bottom">
-        <p class="footer__copy">&copy; {{ currentYear }} DEKA ERP. All rights reserved.</p>
+        <p class="footer__copy">&copy; {{ currentYear }} DEKA Central. All rights reserved.</p>
         <p class="footer__tech">
           Built by the <span class="footer__tech-link">Smooth Operators</span>
         </p>

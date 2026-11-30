@@ -5,7 +5,7 @@
         <div class="cta__glow"></div>
         <h2 class="cta__title">Ready to run your business<br />in one place?</h2>
         <p class="cta__subtitle">
-          Get started with DEKA ERP today. No credit card required.
+          Get started with DEKA Central today. No credit card required.
         </p>
         <div class="cta__actions btn-row">
           <a href="https://cloud.dekaerp.com" class="btn btn--primary btn--large cta__btn" id="cta-primary">

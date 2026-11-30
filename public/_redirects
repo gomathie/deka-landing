@@ -1,1 +1,9 @@
+# Website-module guide pages removed when /guide became a copy of the app's
+# user guide (2026-11-30); old links go to the guide home.
+/guide/website-blog-posts /guide 301
+/guide/website-configurations /guide 301
+/guide/website-customers /guide 301
+/guide/website-pages /guide 301
+/guide/website-settings /guide 301
+
 /* /index.html 200

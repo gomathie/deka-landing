@@ -41,7 +41,7 @@ const moduleGroups = [
     icon: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>',
     modules: [
       { name: 'Sales', desc: 'Quotations, sales orders, order templates' },
-      { name: 'Invoicing', desc: 'Invoices, credit notes, refunds, payment terms' },
+      { name: 'Invoicing', desc: 'Invoices, credit notes, recurring invoices, reminders with the invoice PDF, expenses paid on the spot' },
       { name: 'Contacts', desc: 'Customers, vendors, bank accounts, industries' },
       { name: 'Customer Portal', desc: 'Customers view their own orders and documents' },
     ]
@@ -52,8 +52,8 @@ const moduleGroups = [
     icon: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>',
     modules: [
       { name: 'Purchasing', desc: 'RFQs, purchase orders, vendor bills, pricelists' },
-      { name: 'Accounting', desc: 'Chart of accounts, journals, taxes, reporting' },
-      { name: 'Payments', desc: 'Methods, registration, reconciliation against invoices' },
+      { name: 'Accounting', desc: 'Chart of accounts, taxes, multi-currency, bank and Mobile Money statement import, reconciliation, monthly summary PDF' },
+      { name: 'Payments', desc: 'One payment for several invoices, customer credit, paid-now on invoices and bills' },
     ]
   },
   {
@@ -61,7 +61,9 @@ const moduleGroups = [
     name: 'Make & Move',
     icon: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>',
     modules: [
-      { name: 'Inventory', desc: 'Warehouses, receipts, deliveries, lots, serial numbers, barcode' },
+      { name: 'Inventory', desc: 'Warehouses, receipts, deliveries, lots, serial numbers' },
+      { name: 'Barcode', desc: 'Scan products and operations from a phone or scanner' },
+      { name: 'Logistics', desc: 'Vehicles, drivers, shipments, delivery stops and charges' },
       { name: 'Manufacturing', desc: 'Bills of materials, work orders, work centres, availability' },
       { name: 'Products', desc: 'Variants, categories, attributes, units, pricelists' },
     ]
@@ -73,6 +75,7 @@ const moduleGroups = [
     modules: [
       { name: 'Projects & Timesheets', desc: 'Projects, tasks, milestones, time tracking' },
       { name: 'Employees', desc: 'Records, departments, contracts, documents' },
+      { name: 'Attendance', desc: 'Clock in and out, attendance reports' },
       { name: 'Time Off & Recruitment', desc: 'Leave requests, job postings, applicants' },
       { name: 'Maintenance', desc: 'Equipment, requests, teams, scheduling' },
     ]

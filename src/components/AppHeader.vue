@@ -1,8 +1,8 @@
 <template>
   <header class="header" :class="{ 'header--scrolled': isScrolled || solid }" id="site-header">
     <div class="container header__inner">
-      <router-link to="/" class="header__logo" aria-label="DEKA ERP Home">
-        <img src="/logos/logo-full-light.svg" alt="DEKA ERP" class="header__logo-img header__logo-img--light" width="126" height="35" />
+      <router-link to="/" class="header__logo" aria-label="DEKA Central Home">
+        <img src="/logos/logo-full-light.svg" alt="DEKA Central" class="header__logo-img header__logo-img--light" width="126" height="35" />
       </router-link>
 
       <nav class="header__nav" :class="{ 'header__nav--open': menuOpen }" id="main-nav" aria-label="Main navigation">

@@ -1,12 +1,12 @@
-# DEKA ERP — Marketing Landing Page
+# DEKA Central — Marketing Landing Page
 
-Marketing landing page for **DEKA ERP** (`dekaerp.com`), built with **Vue 3 + Vite** and optimized for deployment to **Cloudflare Pages**.
+Marketing landing page for **DEKA Central** (`dekaerp.com`), built with **Vue 3 + Vite** and optimized for deployment to **Cloudflare Pages**.
 
 ---
 
 ## 🎨 Brand Design System
 
-Built strictly following the official DEKA ERP brand guide and palette:
+Built strictly following the official DEKA Central brand guide and palette:
 
 | Token | Hex | Usage |
 |---|---|---|
@@ -37,7 +37,7 @@ script to change it; `index.html` already carries the matching `og:image:width`,
 ## 🚀 Sections & Features
 
 1. **Header**: Responsive navbar with DEKA logo, smooth anchor scrolling, mobile drawer menu with blur backdrop, and direct links to application portal.
-2. **Hero Section**: Value proposition headline, amber gradient highlights, quick meta pills (Hosted/Self-Hosted, 5 Languages, Built-in Multi-Company), and modular ERP hub visual.
+2. **Hero Section**: Value proposition headline, amber gradient highlights, quick meta pills (Hosted/Self-Hosted, 7 Languages, Built-in Multi-Company), and modular ERP hub visual.
 3. **Problem Section**: Side-by-side comparison ("Without DEKA" vs "With DEKA") highlighting the transition from spreadsheet chaos to unified single-system operations.
 4. **Modules Section**: 4 categorized capability cards:
    - **Sell**: Sales, Invoicing, Contacts, Customer Portal
@@ -62,31 +62,28 @@ Per the project brief:
 
 ## 📚 User Guide (`/guide`)
 
-The documentation at `/guide` has two sources:
+The guide lives in the app (Help → Guide). The public `/guide` is a copy of the
+app's **user** guide only (decision 2026-11-30), so the two never drift apart.
+Admin and super-admin guides stay inside the app. Edit articles in the app
+(`dekaerp/plugins/webkul/support/resources/data/guide.json`), never here.
 
-| Source | File | Maintained by |
-|---|---|---|
-| DEKA-specific walkthroughs | `src/data/guideData.js` | Hand-written — edit directly |
-| Module reference (69 pages) | `src/data/aureusGuides.js` | **Generated** — do not edit |
-
-DEKA ERP is a fork of [AureusERP](https://github.com/aureuserp/aureuserp), so the
-functional documentation is the same product. `scripts/build-guide.cjs` imports the
-upstream user guide, rebrands it, strips the upstream (Aureus-branded) screenshots,
-normalises the HTML to our design system, and writes stable slugs such as
-`/guide/sales-orders-quotations`.
+| File | Maintained by |
+|---|---|
+| `src/data/appGuide.js` | **Generated** by `scripts/sync-app-guide.mjs` — do not edit |
+| `src/data/guideData.js` | Re-exports the generated guide |
 
 ```bash
-# Regenerate from the upstream docs (clones into .docs-source on first run)
+# Copy the app's user guide (reads ../dekaerp by default)
 npm run build:guide
 
-# Pull upstream changes first, then regenerate
-npm run build:guide:refresh
+# Or point it at another copy of guide.json
+npm run build:guide -- path/to/guide.json
 
 # Regenerate public/sitemap.xml from the routes + guide data
 npm run build:sitemap
 ```
 
-The generator also emits two small companion modules so the marketing pages can
+The script also emits two small companion modules so the marketing pages can
 link to and count the documentation without loading the whole corpus:
 `src/data/guideStats.js` (totals, used by the homepage stats band) and
 `src/data/guideIndex.js` (titles only, used by `/sitemap`). The guide route itself

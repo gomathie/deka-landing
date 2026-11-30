@@ -21,7 +21,7 @@
         </h1>
 
         <p class="hero__subtitle animate-in animate-in-delay-2">
-          DEKA ERP unifies sales, purchasing, inventory, manufacturing,
+          DEKA Central unifies sales, purchasing, inventory, manufacturing,
           accounting, and HR into a single platform — so your team stops
           re-keying data and starts running the business.
         </p>
@@ -43,7 +43,7 @@
           </div>
           <div class="hero__meta-item">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-            <span>5 languages</span>
+            <span>7 languages</span>
           </div>
           <div class="hero__meta-item">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>

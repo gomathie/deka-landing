@@ -1,7 +1,7 @@
 // ─────────────────────────────────────────────────────────────
 // GENERATED FILE — do not edit by hand.
-// Run `npm run build:guide` to regenerate from the upstream docs.
-// 12 modules, 69 pages
+// Run `npm run build:guide` to copy the app's user guide again.
+// 17 categories, 77 articles
 // ─────────────────────────────────────────────────────────────
 export const referenceIndex = [
   {
@@ -322,37 +322,6 @@ export const referenceIndex = [
       },
       {
         "id": "project-settings",
-        "title": "Settings",
-        "group": null
-      }
-    ]
-  },
-  {
-    "id": "website",
-    "name": "Website",
-    "pages": [
-      {
-        "id": "website-blog-posts",
-        "title": "Blog Posts",
-        "group": null
-      },
-      {
-        "id": "website-pages",
-        "title": "Pages",
-        "group": null
-      },
-      {
-        "id": "website-customers",
-        "title": "Customers",
-        "group": null
-      },
-      {
-        "id": "website-configurations",
-        "title": "Configurations",
-        "group": null
-      },
-      {
-        "id": "website-settings",
         "title": "Settings",
         "group": null
       }

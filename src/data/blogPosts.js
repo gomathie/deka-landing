@@ -19,13 +19,13 @@ export const categories = {
 export const posts = [
   {
     slug: 'deka-erp-1-5',
-    title: 'DEKA ERP 1.5: every company, one login — and 60 fewer papercuts',
+    title: 'DEKA Central 1.5: every company, one login — and 60 fewer papercuts',
     excerpt:
       'Multi-company is now part of the platform rather than a wish. Add a command palette, native barcode scanning, a Maintenance module, custom fields across nine modules, PostgreSQL support and two security patches, and 1.5 is the largest release so far.',
     category: 'platform',
     date: '2026-08-24',
     readTime: '10 min read',
-    author: 'DEKA ERP Team',
+    author: 'DEKA Central Team',
     featured: true,
     body: [
       {
@@ -262,7 +262,7 @@ export const posts = [
     category: 'growth',
     date: '2026-07-14',
     readTime: '6 min read',
-    author: 'DEKA ERP Team',
+    author: 'DEKA Central Team',
     body: [
       {
         type: 'p',
@@ -348,7 +348,7 @@ export const posts = [
         type: 'callout',
         kind: 'tip',
         label: 'Start narrow',
-        text: 'DEKA ERP is modular for exactly this reason. A business that does not manufacture never has to see Manufacturing. Install what you use, add the rest when you need it.',
+        text: 'DEKA Central is modular for exactly this reason. A business that does not manufacture never has to see Manufacturing. Install what you use, add the rest when you need it.',
       },
     ],
     related: ['quotation-to-cash', 'stock-that-matches-reality'],
@@ -356,21 +356,25 @@ export const posts = [
 
   {
     slug: 'one-platform-fourteen-jobs',
-    title: 'One platform, fourteen jobs: a tour of DEKA ERP',
+    title: 'One platform, fourteen jobs: a tour of DEKA Central',
     excerpt:
       '“ERP” is a category name, not a description. Here is the plain-English version of what the system actually covers — sell, buy, make and move, run — and which parts you can safely ignore until you need them.',
     category: 'operations',
     date: '2026-07-21',
     readTime: '8 min read',
-    author: 'DEKA ERP Team',
+    author: 'DEKA Central Team',
     body: [
+      {
+        type: 'p',
+        text: 'Updated 30 November 2026: since this tour was written, DEKA Central has grown to seventeen modules (Logistics, Attendance and Barcode joined) and seven interface languages (Russian and Swahili joined). The tour below describes the original fourteen.',
+      },
       {
         type: 'p',
         text: '“Enterprise resource planning” is one of those phrases that manages to be both accurate and useless. It tells you the software is large. It does not tell you what happens when you sit down in front of it on a Tuesday.',
       },
       {
         type: 'p',
-        text: 'So here is the concrete version. DEKA ERP is organised into fourteen modules across four groups, and you install only the ones you need. This is what each group actually does.',
+        text: 'So here is the concrete version. DEKA Central is organised into fourteen modules across four groups, and you install only the ones you need. This is what each group actually does.',
       },
       {
         type: 'table',
@@ -528,7 +532,7 @@ export const posts = [
     category: 'operations',
     date: '2026-07-28',
     readTime: '7 min read',
-    author: 'DEKA ERP Team',
+    author: 'DEKA Central Team',
     body: [
       {
         type: 'p',
@@ -621,7 +625,7 @@ export const posts = [
     category: 'growth',
     date: '2026-08-06',
     readTime: '6 min read',
-    author: 'DEKA ERP Team',
+    author: 'DEKA Central Team',
     body: [
       {
         type: 'p',
@@ -686,7 +690,7 @@ export const posts = [
       {
         type: 'callout',
         kind: 'tip',
-        label: 'In DEKA ERP',
+        label: 'In DEKA Central',
         text: 'Multi-company is part of the platform, not an add-on. Entities are created from Settings, users are granted access per company, and the switcher in the top bar moves between them in one click — one installation, one login.',
       },
     ],
@@ -701,7 +705,7 @@ export const posts = [
     category: 'inventory',
     date: '2026-08-13',
     readTime: '7 min read',
-    author: 'DEKA ERP Team',
+    author: 'DEKA Central Team',
     body: [
       {
         type: 'p',
@@ -799,7 +803,7 @@ export const posts = [
     category: 'platform',
     date: '2026-08-18',
     readTime: '7 min read',
-    author: 'DEKA ERP Team',
+    author: 'DEKA Central Team',
     body: [
       {
         type: 'p',
@@ -896,14 +900,14 @@ export const posts = [
         text: 'None of these are arguments against open source. They are arguments for choosing it deliberately — and for taking the managed option when nobody on the team wants to own a server.',
       },
 
-      { type: 'h2', text: 'Applying the test to DEKA ERP' },
+      { type: 'h2', text: 'Applying the test to DEKA Central' },
       {
         type: 'p',
         text: 'It would be cheap to make this argument and then dodge our own three questions, so here are the answers plainly.',
       },
       {
         type: 'p',
-        text: 'DEKA ERP is built on an open-source core: an MIT-licensed Laravel and Filament application. We maintain and operate our own build of it rather than publishing that build, so the honest claim is not “take our source” — it is that the foundation underneath is public, standard, and not any single vendor’s private property.',
+        text: 'DEKA Central is built on an open-source core: an MIT-licensed Laravel and Filament application. We maintain and operate our own build of it rather than publishing that build, so the honest claim is not “take our source” — it is that the foundation underneath is public, standard, and not any single vendor’s private property.',
       },
       {
         type: 'p',
@@ -945,7 +949,7 @@ export const posts = [
     category: 'finance',
     date: '2026-08-20',
     readTime: '6 min read',
-    author: 'DEKA ERP Team',
+    author: 'DEKA Central Team',
     body: [
       {
         type: 'p',
@@ -1032,7 +1036,7 @@ export const posts = [
     category: 'platform',
     date: '2026-08-22',
     readTime: '5 min read',
-    author: 'DEKA ERP Team',
+    author: 'DEKA Central Team',
     body: [
       {
         type: 'p',
@@ -1088,7 +1092,7 @@ export const posts = [
       { type: 'h2', text: 'You are allowed to change your mind' },
       {
         type: 'p',
-        text: 'The decision is less permanent than it feels, provided the software is the same in both places. Because DEKA ERP is the same application whether we host it or you do, starting on the cloud and moving in-house later is a migration of data and configuration rather than a replacement project.',
+        text: 'The decision is less permanent than it feels, provided the software is the same in both places. Because DEKA Central is the same application whether we host it or you do, starting on the cloud and moving in-house later is a migration of data and configuration rather than a replacement project.',
       },
       {
         type: 'p',

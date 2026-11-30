@@ -61,7 +61,7 @@
       <!-- Left Sidebar: Categories & Guides -->
       <aside id="guide-sidebar" class="guide-sidebar" :class="{ 'guide-sidebar--open': isMobileMenuOpen }">
         <div class="guide-sidebar__header">
-          <span class="guide-sidebar__title">DEKA ERP Documentation</span>
+          <span class="guide-sidebar__title">DEKA Central Documentation</span>
           <span class="guide-sidebar__subtitle">{{ totalGuides }} guides across {{ guideCategories.length }} modules</span>
         </div>
 
@@ -204,7 +204,7 @@
                     <div class="guide-ui-dots">
                       <span></span><span></span><span></span>
                     </div>
-                    <span class="guide-ui-title">{{ step.uiPreview.title || 'DEKA ERP Admin Panel' }}</span>
+                    <span class="guide-ui-title">{{ step.uiPreview.title || 'DEKA Central Admin Panel' }}</span>
                     <span class="guide-ui-pill">{{ step.uiPreview.module || 'Dashboard' }}</span>
                   </div>
                   <div class="guide-ui-preview__body">
@@ -546,7 +546,7 @@ watch(
 watch(
   currentGuide,
   (guide) => {
-    if (guide) document.title = `${guide.title} — DEKA ERP User Guide`
+    if (guide) document.title = `${guide.title} — DEKA Central User Guide`
     activeHeading.value = pageOutline.value[0]?.id ?? ''
     nextTick(syncActiveHeading)
   },
@@ -584,7 +584,7 @@ onUnmounted(() => {
   window.removeEventListener('keydown', handleKeydown)
   window.removeEventListener('scroll', syncActiveHeading)
   document.body.style.overflow = ''
-  document.title = 'DEKA ERP'
+  document.title = 'DEKA Central'
 })
 
 const getCellClass = (cellValue) => {

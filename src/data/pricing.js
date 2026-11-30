@@ -47,7 +47,7 @@ export const tiers = [
     highlights: [
       'Up to 3 companies',
       'Up to 25 users',
-      'All 14 modules, including Manufacturing',
+      'All 17 modules, including Manufacturing',
       'Multi-company switcher and per-company access',
       'REST API and spreadsheet import/export',
       'Custom fields across nine modules',
@@ -125,7 +125,7 @@ export const comparison = [
     group: 'Platform',
     rows: [
       { label: 'Command palette (Ctrl+K)', starter: true, business: true, enterprise: true },
-      { label: 'Five interface languages', starter: true, business: true, enterprise: true },
+      { label: 'Seven interface languages', starter: true, business: true, enterprise: true },
       { label: 'Spreadsheet import and export', starter: true, business: true, enterprise: true },
       { label: 'REST API with token auth', starter: false, business: true, enterprise: true },
       { label: 'Custom fields', starter: false, business: true, enterprise: true },

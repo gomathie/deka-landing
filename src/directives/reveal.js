@@ -17,6 +17,7 @@
 const DURATION = 600
 const STAGGER = 90
 const DISTANCE = '20px'
+const FALLBACK_MS = 2000
 
 const prefersReducedMotion = () =>
   window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
@@ -67,7 +68,20 @@ export const reveal = {
 
     const base = Number(binding.value?.delay ?? 0)
     targetsOf(el, binding).forEach((node, i) => {
-      hide(node, base + (binding.modifiers.children ? i * STAGGER : 0))
+      // Content already on the first screen is never hidden: a visitor,
+      // a link preview or a print-out sees it at once.
+      if (node.getBoundingClientRect().top < window.innerHeight) return
+
+      const delay = base + (binding.modifiers.children ? i * STAGGER : 0)
+      hide(node, delay)
+
+      // Safety net: anything still hidden after a short while is shown, so
+      // full-page captures, crawlers and fast scrolls never get blank sections.
+      window.setTimeout(() => {
+        if (node.style.opacity !== '0') return
+        observer?.unobserve(node)
+        settle(node, delay)
+      }, FALLBACK_MS + delay)
     })
   },
 

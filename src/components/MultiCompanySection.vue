@@ -7,7 +7,7 @@
           <h2 class="section-title">Multi-company is built in. Not bolted on.</h2>
           <p class="section-subtitle">
             Most systems at this level charge extra for multi-company — or don't offer it.
-            DEKA ERP runs several legal entities from one installation, with complete data
+            DEKA Central runs several legal entities from one installation, with complete data
             separation and a switcher to move between them.
           </p>
 
@@ -38,7 +38,7 @@
               </div>
               <div>
                 <h4 class="multicompany__feature-title">Granular access control</h4>
-                <p class="multicompany__feature-desc">Grant users access to specific companies. Roles and permissions per module.</p>
+                <p class="multicompany__feature-desc">Grant users access to specific companies. Roles and permissions per module. Each company can send its email and SMS through its own provider.</p>
               </div>
             </div>
           </div>

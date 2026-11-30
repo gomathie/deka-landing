@@ -89,7 +89,7 @@
         <aside class="post-cta">
           <div>
             <h2 class="post-cta__title">Put this into practice</h2>
-            <p class="post-cta__text">DEKA ERP runs the whole flow — quotation to payment, one record throughout.</p>
+            <p class="post-cta__text">DEKA Central runs the whole flow — quotation to payment, one record throughout.</p>
           </div>
           <a href="https://cloud.dekaerp.com" class="btn btn--primary">Get started</a>
         </aside>
@@ -167,13 +167,13 @@ const tagStyle = (id) => {
 watch(
   post,
   (value) => {
-    document.title = value ? `${value.title} — DEKA ERP` : 'Post not found — DEKA ERP'
+    document.title = value ? `${value.title} — DEKA Central` : 'Post not found — DEKA Central'
   },
   { immediate: true }
 )
 
 onUnmounted(() => {
-  document.title = 'DEKA ERP'
+  document.title = 'DEKA Central'
 })
 </script>
 

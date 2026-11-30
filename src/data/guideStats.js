@@ -1,8 +1,7 @@
 // ─────────────────────────────────────────────────────────────
 // GENERATED FILE — do not edit by hand.
-// Run `npm run build:guide` to regenerate from the upstream docs.
-// 12 modules, 69 pages
+// Run `npm run build:guide` to copy the app's user guide again.
+// 17 categories, 77 articles
 // ─────────────────────────────────────────────────────────────
-
-export const referenceModules = 12;
-export const referencePages = 69;
+export const referenceModules = 11;
+export const referencePages = 77;

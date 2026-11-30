@@ -1,5 +1,5 @@
 <template>
-  <section class="trust" aria-label="DEKA ERP at a glance">
+  <section class="trust" aria-label="DEKA Central at a glance">
     <div class="container">
       <dl class="trust__grid" v-reveal.children>
         <div v-for="stat in stats" :key="stat.label" class="trust__item">
@@ -20,9 +20,9 @@
 import { referencePages } from '../data/guideStats.js'
 
 const stats = [
-  { value: '14', label: 'Modules, installed à la carte' },
+  { value: '17', label: 'Modules, installed à la carte' },
   { value: Math.floor(referencePages / 10) * 10, suffix: '+', label: 'Step-by-step guides' },
-  { value: '5', label: 'Interface languages' },
+  { value: '7', label: 'Interface languages' },
   { value: '∞', glyph: true, label: 'Companies, one installation' },
 ]
 </script>

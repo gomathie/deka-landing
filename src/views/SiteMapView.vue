@@ -3,7 +3,7 @@
     <div class="container section">
       <div class="sitemap-header animate-in">
         <h1 class="sitemap-title">Site Map</h1>
-        <p class="sitemap-subtitle">Navigate through DEKA ERP's features, documentation, and resources.</p>
+        <p class="sitemap-subtitle">Navigate through DEKA Central's features, documentation, and resources.</p>
       </div>
 
       <div class="sitemap-grid animate-in animate-in-delay-1">
